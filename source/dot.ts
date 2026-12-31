@@ -24,12 +24,7 @@ export type ArrowType =
 	| "vee";
 export type Color = string;
 export type EdgeStyle =
-	| "bold"
-	| "dashed"
-	| "dotted"
-	| "invis"
-	| "solid"
-	| "tapered";
+	"bold" | "dashed" | "dotted" | "invis" | "solid" | "tapered";
 export type NodeStyle =
 	| "bold"
 	| "dashed"
@@ -43,16 +38,7 @@ export type NodeStyle =
 	| "striped"
 	| "wedged";
 export type PortPos =
-	| "n"
-	| "ne"
-	| "e"
-	| "se"
-	| "s"
-	| "sw"
-	| "w"
-	| "nw"
-	| "c"
-	| "_";
+	"n" | "ne" | "e" | "se" | "s" | "sw" | "w" | "nw" | "c" | "_";
 export type RankDir = "LR" | "RL" | "TB" | "BT";
 export type RankType = "same" | "min" | "source" | "max" | "sink";
 export type Shape =
